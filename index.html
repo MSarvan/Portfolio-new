@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1a0805">
+<title>Saravanan M Portfolio</title>
+<meta name="description" content="Portfolio of Saravanan M., a React.js developer from Salem, Tamil Nadu.">
+<meta property="og:title" content="Saravanan M Portfolio">
+<meta property="og:description" content="Portfolio of Saravanan M., a React.js developer from Salem, Tamil Nadu.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=Hanken+Grotesk:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header class="bar" id="top">
+  <div class="wrap">
+    <div class="bar-in">
+      <a class="logo" href="#home" aria-label="Saravanan M, home"><span class="logo-mark">SM</span>Saravanan M.<small>®</small></a>
+      <nav class="nav" aria-label="Main">
+        <a href="#home">Home<sup>*</sup></a>
+        <a href="#skills">Skills<sup>*</sup></a>
+        <a href="#journey">Journey<sup>*</sup></a>
+        <a href="#work">Work<sup>*</sup></a>
+      </nav>
+      <div class="bar-right">
+        <a class="btn btn-sm" href="#contact">Say hello<sup style="color:inherit">*</sup></a>
+        <button class="burger" id="burger" aria-expanded="false" aria-controls="panel" aria-label="Open menu">
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 5h14M2 9h14M2 13h14"/></svg>
+        </button>
+      </div>
+    </div>
+    <nav class="panel" id="panel" aria-label="Mobile">
+      <a href="#home">Home</a>
+      <a href="#skills">Skills</a>
+      <a href="#journey">Journey</a>
+      <a href="#work">Work</a>
+      <a href="#contact">Say hello</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero frame" id="home">
+    <canvas class="hero-canvas" id="hero-canvas" aria-hidden="true"></canvas>
+    <div class="hero-copy">
+      <span class="status"><i class="dot"></i>Open to remote or hybrid roles</span>
+      <h1>Responsive web products, built in <em>React</em>.</h1>
+      <p class="lede">I'm Saravanan, a React.js developer with 1 year and 9 months of hands-on experience in JavaScript, HTML, CSS, React and Next.js. I turn wireframes into fast, good-looking applications.</p>
+      <div class="hero-actions">
+        <a class="btn" href="#work">See my work<sup style="color:inherit">*</sup></a>
+        <span class="mail-line"><span id="hero-mail">sarvan.m20@gmail.com</span> <b>&#xFE42;</b></span>
+      </div>
+    </div>
+    <div class="orbit" role="img" aria-label="Diagram of the tools I work with, orbiting React">
+      <i class="axis axis-h"></i><i class="axis axis-v"></i>
+      <div class="ring ring-in">
+        <div class="node" style="--a:20deg"><span class="node-chip">HTML</span></div>
+        <div class="node" style="--a:110deg"><span class="node-chip">CSS</span></div>
+        <div class="node" style="--a:200deg"><span class="node-chip">JavaScript</span></div>
+        <div class="node" style="--a:290deg"><span class="node-chip">Context API</span></div>
+      </div>
+      <div class="ring ring-out">
+        <div class="node" style="--a:30deg"><span class="node-chip">Next.js</span></div>
+        <div class="node" style="--a:90deg"><span class="node-chip">Node.js</span></div>
+        <div class="node" style="--a:150deg"><span class="node-chip">Express.js</span></div>
+        <div class="node" style="--a:210deg"><span class="node-chip">REST APIs</span></div>
+        <div class="node" style="--a:270deg"><span class="node-chip">Axios</span></div>
+        <div class="node" style="--a:330deg"><span class="node-chip">Figma</span></div>
+      </div>
+      <div class="core"><strong>React</strong><span>Core stack</span></div>
+    </div>
+  </section>
+
+  <section class="sec" id="about">
+    <div class="sec-head">
+      <span class="eyebrow">The profile</span>
+      <h2>An engineer turned frontend developer</h2>
+    </div>
+    <div class="profile">
+      <figure class="frame photo" style="margin:0">
+        <img src="assets/photo.jpg" alt="Portrait of Saravanan M." width="480" height="520">
+        <figcaption><span>Saravanan M.</span><span>Salem, IN</span></figcaption>
+      </figure>
+      <div class="about">
+        <p>I build user-responsive products with JavaScript, HTML, CSS and React, and I enjoy making dynamic web applications that look good too.</p>
+        <p>My path started in mechanical engineering, then a full-time full-stack program at Masai School, then two frontend roles where I built features from scratch and worked closely with backend teams. I keep learning new skills, and I want a challenging environment where I can contribute and grow.</p>
+        <dl class="facts">
+          <dt>Based in</dt><dd>Salem, Tamil Nadu</dd>
+          <dt>Experience</dt><dd>1 year and 9 months as a React.js developer</dd>
+          <dt>Education</dt><dd>B.E. Mechanical (First Class), then Full-Stack Web Development at Masai School</dd>
+          <dt>Languages</dt><dd>English and Tamil</dd>
+          <dt>Availability</dt><dd>Remote or hybrid roles, willing to relocate</dd>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="skills">
+    <div class="sec-head">
+      <span class="eyebrow">Skills</span>
+      <h2>One stack, from the interface to the API.</h2>
+      <p class="lede">The tools I use day to day, grouped by what they do in a project.</p>
+    </div>
+    <div class="rows">
+      <div class="row">
+        <div><span class="label">Interface</span><h3>Markup, style and logic</h3></div>
+        <div>
+          <p>Responsive layouts with semantic markup and CSS, SASS where a project needs it, and JavaScript for the behavior.</p>
+          <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">SASS</span><span class="tag">JavaScript</span></div>
+        </div>
+      </div>
+      <div class="row">
+        <div><span class="label">Frameworks</span><h3>React and Next.js</h3></div>
+        <div>
+          <p>Reusable React components, and Next.js applications using SSR, SSG and CSR strategies with both the App Router and the Pages Router.</p>
+          <div class="tags"><span class="tag">React</span><span class="tag">Next.js</span><span class="tag">JSX</span></div>
+        </div>
+      </div>
+      <div class="row">
+        <div><span class="label">State and data</span><h3>Hooks, context and fetching</h3></div>
+        <div>
+          <p>State with useState, useEffect and useMemo, context-based state management, and async data fetching with error handling and loading states.</p>
+          <div class="tags"><span class="tag">React hooks</span><span class="tag">Context API</span><span class="tag">Redux</span><span class="tag">Axios</span><span class="tag">RESTful APIs</span></div>
+        </div>
+      </div>
+      <div class="row">
+        <div><span class="label">Backend basics</span><h3>APIs and databases</h3></div>
+        <div>
+          <p>RESTful APIs through Next.js API routes, plus Node.js, Express and MongoDB in a team project.</p>
+          <div class="tags"><span class="tag">Node.js</span><span class="tag">Express.js</span><span class="tag">MongoDB</span><span class="tag">Mongoose</span></div>
+        </div>
+      </div>
+      <div class="row">
+        <div><span class="label">Design and workflow</span><h3>From wireframe to team</h3></div>
+        <div>
+          <p>Translating wireframes into working code, and working with teams that are remote.</p>
+          <div class="tags"><span class="tag">Figma</span><span class="tag">Remote collaboration</span><span class="tag">Planning and execution</span><span class="tag">Counter measures</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="bring">
+    <div class="sec-head">
+      <span class="eyebrow">What you get</span>
+      <h2>A developer who ships the front end and talks to the back end.</h2>
+    </div>
+    <div class="grid4">
+      <article class="frame bring">
+        <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="5" y="5" width="12" height="12"/><rect x="23" y="5" width="12" height="12"/><rect x="5" y="23" width="12" height="12"/><path d="M29 23v12M23 29h12"/></svg>
+        <h3>Reusable components</h3>
+        <p>User-facing features built in React as components the team can use again.</p>
+      </article>
+      <article class="frame bring">
+        <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 8h18v14H5zM9 12h10M9 16h6"/><path d="M26 18l9 6-9 6zM6 32h14"/></svg>
+        <h3>Wireframe to working code</h3>
+        <p>Fluent in JavaScript, with experience turning wireframes into running pages.</p>
+      </article>
+      <article class="frame bring">
+        <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="9" cy="20" r="4"/><circle cx="31" cy="10" r="4"/><circle cx="31" cy="30" r="4"/><path d="M13 19l14-7M13 21l14 7"/></svg>
+        <h3>Smooth API integration</h3>
+        <p>Third-party and REST APIs, with async fetching, error handling and loading states.</p>
+      </article>
+      <article class="frame bring">
+        <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="20" cy="20" r="14"/><path d="M6 20h28M20 6c-6 6-6 22 0 28M20 6c6 6 6 22 0 28"/></svg>
+        <h3>Ready for remote teams</h3>
+        <p>Close collaboration with backend teams, plus planning and execution that holds up remotely.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="sec" id="journey">
+    <div class="sec-head">
+      <span class="eyebrow">Journey</span>
+      <h2>From the classroom to production code.</h2>
+      <p class="lede">Five steps, oldest first.</p>
+    </div>
+    <div class="steps">
+      <article class="step">
+        <div class="step-when"><span class="step-n">01</span><span>March 2016</span></div>
+        <div class="step-body">
+          <h3>NSQF Level-4 certification</h3>
+          <p class="step-where">National Skill Qualifications Framework</p>
+          <p class="step-where">Field Technician, Computing and Peripherals</p>
+        </div>
+      </article>
+      <article class="step">
+        <div class="step-when"><span class="step-n">02</span><span>Graduated 2018</span></div>
+        <div class="step-body">
+          <h3>B.E. Mechanical, First Class</h3>
+          <p class="step-where">K.S.R College of Engineering, Namakkal</p>
+        </div>
+      </article>
+      <article class="step">
+        <div class="step-when"><span class="step-n">03</span><span>Jul 2021 to Jul 2022</span></div>
+        <div class="step-body">
+          <h3>Full-Stack Web Development</h3>
+          <p class="step-where">Masai School, Bengaluru (full time)</p>
+        </div>
+      </article>
+      <article class="step">
+        <div class="step-when"><span class="step-n">04</span><span>Jul 2022 to Dec 2023</span></div>
+        <div class="step-body">
+          <h3>React.js Developer</h3>
+          <p class="step-where">INR.Group, a subsidiary of Nvest.Group &middot; Hyderabad, Telangana</p>
+          <ul>
+            <li>Worked on multiple frontend projects, building products from scratch with React and integrating APIs alongside backend teams.</li>
+            <li>Developed user-facing features in React and built reusable components for future use.</li>
+            <li>Translated wireframes into working code in JavaScript.</li>
+            <li>Applied best practices and problem-solving approaches suited to each project.</li>
+          </ul>
+        </div>
+      </article>
+      <article class="step">
+        <div class="step-when"><span class="step-n">05</span><span>Nov 2024 to Jan 2025</span></div>
+        <div class="step-body">
+          <h3>Software Development Engineer</h3>
+          <p class="step-where">4N EcoTech &middot; Bengaluru, Karnataka</p>
+          <ul>
+            <li>Built dynamic web applications in Next.js (App Router and Pages Router) with SSR, SSG and CSR strategies.</li>
+            <li>Created and integrated RESTful APIs with Next.js API routes for smooth frontend and backend communication.</li>
+            <li>Managed state with React hooks (useState, useEffect, useMemo) and context-based state management.</li>
+            <li>Integrated third-party APIs and handled async data fetching with proper error handling and loading states.</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="sec" id="work">
+    <div class="sec-head">
+      <span class="eyebrow">Work</span>
+      <h2>Two projects, one solo and one with a team.</h2>
+    </div>
+    <div class="grid2">
+      <article class="frame proj">
+        <div class="mock" aria-hidden="true">
+          <svg viewBox="0 0 320 130">
+            <rect class="m-box" x="8" y="8" width="304" height="114"/>
+            <rect class="m-line" x="20" y="18" width="70" height="8"/>
+            <rect class="m-box" x="244" y="16" width="52" height="14" rx="7"/><circle class="m-acc" cx="289" cy="23" r="4"/>
+            <rect class="m-box" x="20" y="42" width="82" height="68"/><rect class="m-line" x="26" y="48" width="70" height="40"/><rect class="m-acc" x="26" y="94" width="40" height="5"/><rect class="m-line" x="26" y="102" width="28" height="4"/>
+            <rect class="m-box" x="119" y="42" width="82" height="68"/><rect class="m-line" x="125" y="48" width="70" height="40"/><rect class="m-acc" x="125" y="94" width="40" height="5"/><rect class="m-line" x="125" y="102" width="28" height="4"/>
+            <rect class="m-box" x="218" y="42" width="82" height="68"/><rect class="m-line" x="224" y="48" width="70" height="40"/><rect class="m-acc" x="224" y="94" width="40" height="5"/><rect class="m-line" x="224" y="102" width="28" height="4"/>
+          </svg>
+        </div>
+        <span class="proj-meta">Solo project &middot; built in 2 days</span>
+        <h3>Filmfusion</h3>
+        <p>A movie app with information on your favourite movies and series, such as cast, release date and awards.</p>
+        <div>
+          <h4>Features</h4>
+          <ul>
+            <li>Browse and search movies and series</li>
+            <li>Detailed information and trailers on separate pages</li>
+            <li>Pagination for large data sets</li>
+            <li>Light and dark mode toggle</li>
+            <li>Responsive design</li>
+          </ul>
+        </div>
+        <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">SASS</span><span class="tag">JavaScript</span><span class="tag">React</span><span class="tag">ContextAPI</span><span class="tag">RESTful API</span><span class="tag">JSX</span></div>
+      </article>
+
+      <article class="frame proj">
+        <div class="mock" aria-hidden="true">
+          <svg viewBox="0 0 320 130">
+            <rect class="m-box" x="8" y="8" width="304" height="114"/>
+            <rect class="m-line" x="20" y="18" width="60" height="8"/><rect class="m-acc" x="262" y="17" width="38" height="10"/>
+            <circle class="m-line" cx="32" cy="52" r="9"/><rect class="m-line" x="50" y="46" width="150" height="6"/><rect class="m-line" x="50" y="58" width="100" height="5"/>
+            <circle class="m-line" cx="32" cy="86" r="9"/><rect class="m-line" x="50" y="80" width="170" height="6"/><rect class="m-line" x="50" y="92" width="120" height="5"/>
+            <rect class="m-box" x="236" y="42" width="64" height="62"/><rect class="m-line" x="244" y="52" width="48" height="5"/><rect class="m-line" x="244" y="64" width="36" height="5"/><rect class="m-acc" x="244" y="82" width="26" height="6"/>
+          </svg>
+        </div>
+        <span class="proj-meta">Team of 5 &middot; built in 6 days</span>
+        <h3>Clone of Dev.to</h3>
+        <p>DEV is a community of software developers who help one another out. This is a collaborative clone of that platform.</p>
+        <div>
+          <h4>Features</h4>
+          <ul>
+            <li>User authentication</li>
+            <li>Articles section</li>
+            <li>Tutorial videos</li>
+            <li>Create post</li>
+          </ul>
+        </div>
+        <div>
+          <h4>My part</h4>
+          <ul>
+            <li>Signup and signin pages with validation</li>
+            <li>Navbar and footer</li>
+          </ul>
+        </div>
+        <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">ExpressJs</span><span class="tag">MongoDb</span><span class="tag">Mongoose</span><span class="tag">React</span><span class="tag">Redux</span></div>
+      </article>
+    </div>
+    <div class="more"><a class="btn btn-ghost" href="https://github.com/MSarvan" target="_blank" rel="noopener">More on GitHub<sup>*</sup></a></div>
+  </section>
+
+  <section class="sec" id="beyond">
+    <div class="sec-head">
+      <span class="eyebrow">Beyond the code</span>
+      <h2>Music, writing and a bit of cricket.</h2>
+    </div>
+    <div class="grid3">
+      <article class="frame card">
+        <h3>Accomplishments</h3>
+        <div class="award"><b>Percussionist</b><span>1st prize, light band music &middot; March 2015</span></div>
+        <div class="award"><b>Group singing</b><span>2nd prize &middot; March 2017</span></div>
+      </article>
+      <article class="frame card">
+        <h3>Interests and languages</h3>
+        <div class="tags"><span class="tag">Writing</span><span class="tag">Music</span><span class="tag">Cricket</span></div>
+        <div class="tags"><span class="tag">English</span><span class="tag">Tamil</span></div>
+      </article>
+      <article class="frame card">
+        <h3>Soft skills</h3>
+        <div class="tags"><span class="tag">Remote collaboration</span><span class="tag">Planning and execution</span><span class="tag">Counter measures</span></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="sec" id="contact">
+    <div class="frame cta">
+      <span class="eyebrow">Contact</span>
+      <h2>Looking for a React developer?</h2>
+      <p class="lede">I'm open to remote or hybrid roles and willing to relocate. Send a note about the role or project.</p>
+      <div class="hero-actions">
+        <a class="btn" href="mailto:sarvan.m20@gmail.com">Write an email<sup style="color:inherit">*</sup></a>
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/saravana-m" target="_blank" rel="noopener">LinkedIn<sup>*</sup></a>
+        <a class="btn btn-ghost" href="https://github.com/MSarvan" target="_blank" rel="noopener">GitHub<sup>*</sup></a>
+      </div>
+      <div class="contact-list">
+        <div class="c-item"><div><small>Email</small><span class="val" id="c-mail">sarvan.m20@gmail.com</span></div><button class="btn btn-ghost btn-sm" data-copy="sarvan.m20@gmail.com" type="button">Copy</button></div>
+        <div class="c-item"><div><small>Mobile</small><span class="val" id="c-phone">+91 95976 29030</span></div><button class="btn btn-ghost btn-sm" data-copy="+91 95976 29030" type="button">Copy</button></div>
+        <div class="c-item"><div><small>Location</small><span class="val">Salem, Tamil Nadu</span></div></div>
+        <div class="c-item"><div><small>Availability</small><span class="val">Remote or hybrid</span></div></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap">
+  <div class="foot">
+    <div>
+      <a class="logo" href="#home"><span class="logo-mark">SM</span>Saravanan M.<small>®</small></a>
+      <p>React.js developer building responsive products. Based in Salem, Tamil Nadu.</p>
+    </div>
+    <div>
+      <h5>Navigation</h5>
+      <ul><li><a href="#home">Home</a></li><li><a href="#skills">Skills</a></li><li><a href="#journey">Journey</a></li><li><a href="#work">Work</a></li></ul>
+    </div>
+    <div>
+      <h5>Social</h5>
+      <ul><li><a href="https://www.linkedin.com/in/saravana-m" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="https://github.com/MSarvan" target="_blank" rel="noopener">GitHub</a></li></ul>
+    </div>
+  </div>
+  <div class="legal"><span>Copyright &copy; 2026 Saravanan M. All rights reserved.</span><span class="mono">sarvan.m20@gmail.com</span></div>
+</footer>
+
+<script src="js/main.js" defer></script>
+<script src="js/hero-bg.js" defer></script>
+</body>
+</html>
