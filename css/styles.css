@@ -1,4 +1,4 @@
-/* Layout concept: dark technical grid like busybox.io. Hairline-framed sections, corner marks, a rotating stack diagram in the hero, a five-step timeline for the journey. */
+/* Layout concept: dark technical grid. Hairline-framed sections, corner marks, a rotating stack diagram in the hero, a five-step timeline for the journey. */
 :root {
   --bg: #1a0805;
   --bg-2: #250e09;
@@ -116,7 +116,7 @@ sup { font-size: 0.7em; color: var(--accent); margin-left: 1px; }
 /* soft veil behind the headline so text stays readable over the strands */
 .hero::after {
   content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
-  background: linear-gradient(90deg, rgba(20, 6, 3, 0.62), rgba(20, 6, 3, 0.2) 55%, transparent 80%);
+  background: linear-gradient(90deg, rgba(20, 6, 3, 0.68), rgba(20, 6, 3, 0.3) 52%, transparent 80%);
 }
 .hero + .sec { border-top: 0; }
 .hero-copy { display: grid; gap: 1.5rem; min-width: 0; animation: rise 0.6s ease-out both; }

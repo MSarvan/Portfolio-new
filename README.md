@@ -2,7 +2,7 @@
 
 Personal portfolio website for Saravanan M., a React.js developer from Salem, Tamil Nadu.
 
-The design is inspired by the dark, technical look of [busybox.io](https://busybox.io/): hairline frames with corner marks, a rotating stack diagram, a five-step timeline and an animated hero background.
+A dark, technical design with hairline frames and corner marks, a rotating stack diagram, a five-step timeline and an animated hero background.
 
 ## Tech stack
 

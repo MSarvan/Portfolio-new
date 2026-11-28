@@ -1,14 +1,16 @@
 /*
- * Hero background: flowing rust-colored strands (WebGL2 fragment shader, no dependencies).
+ * Hero background: flowing, combed rust-colored strands (WebGL2 fragment shader, no dependencies).
  *
  * How it works
- *   - A domain-warped noise field bends a set of parallel lines, so thousands of
- *     fine strands sweep along dune-like ridges.
- *   - A second low-frequency noise field shades the ridges: bright where strands
- *     catch the light, near black in the valleys.
+ *   - A smooth "dune" height field is built from low-frequency noise.
+ *   - Fine parallel strands are drawn as lines of a coordinate that always increases
+ *     across the screen and is gently bent by that height field, so every strand flows
+ *     along the dunes without ever closing into rings.
+ *   - The slope of the height field is lit from one side: sunlit slopes glow orange,
+ *     the far sides fall into deep shadow.
  *   - Each strand gets its own brightness and breaks up along its length, which
- *     gives the fibrous, hair-like texture.
- *   - The whole field drifts slowly, and the pointer gently bends the strands.
+ *     gives the fibrous, combed texture.
+ *   - The field drifts slowly, and the pointer gently pushes the strands aside.
  *
  * Fallbacks: browsers without WebGL2 keep a static CSS gradient (class "no-gl"),
  * and visitors who prefer reduced motion get one still frame.
@@ -44,15 +46,20 @@
     '  return mix(mix(hash(i), hash(i + vec2(1.0, 0.0)), f.x),\n' +
     '             mix(hash(i + vec2(0.0, 1.0)), hash(i + vec2(1.0, 1.0)), f.x), f.y);\n' +
     '}\n' +
-    'float fbm(vec2 p){\n' +
+    '// three smooth octaves, roughly 0..1\n' +
+    'float fbm3(vec2 p){\n' +
     '  float a = 0.5, s = 0.0;\n' +
-    '  for (int i = 0; i < 5; i++){ s += a * noise(p); p = p * 2.03 + vec2(17.1, 9.2); a *= 0.5; }\n' +
-    '  return s;\n' +
+    '  for (int i = 0; i < 3; i++){ s += a * noise(p); p = p * 2.02 + vec2(11.3, 7.7); a *= 0.5; }\n' +
+    '  return s / 0.875;\n' +
     '}\n' +
-    '// smooth two-octave noise: keeps strand paths flowing instead of jittering\n' +
-    'float fbm2(vec2 p){ return 0.62 * noise(p) + 0.38 * noise(p * 2.1 + vec2(7.0, 3.0)); }\n' +
     '\n' +
-    '// one layer of fine parallel strands bent by the field\n' +
+    '// the dune height field\n' +
+    'float height(vec2 p, float t){\n' +
+    '  vec2 q = vec2(fbm3(p * 0.5 + vec2(0.0, t)), fbm3(p * 0.5 + vec2(5.2, 1.3 - t)));\n' +
+    '  return fbm3(p * 0.55 + 1.5 * q + vec2(t * 0.6, 0.0));\n' +
+    '}\n' +
+    '\n' +
+    '// one layer of fine parallel strands: s is the across-strand coordinate\n' +
     'float strands(float s, float k, float seed, float along, float t, float halfWidth){\n' +
     '  float v = s * k;\n' +
     '  float id = floor(v);\n' +
@@ -60,52 +67,54 @@
     '  float d = abs(fract(v) - 0.5) * 2.0;\n' +
     '  float cov = 1.0 - smoothstep(halfWidth - aa, halfWidth + aa, d);\n' +
     '  cov = mix(cov, halfWidth, clamp((aa - 0.45) * 2.0, 0.0, 1.0));\n' +
-    '  float bright = 0.30 + 0.70 * hash(vec2(id, seed));\n' +
-    '  float fade = smoothstep(0.18, 0.72, noise(vec2(id * 0.37 + seed, along * 2.6 + t * 1.5)));\n' +
-    '  return cov * bright * (0.35 + 0.65 * fade);\n' +
+    '  float bright = 0.35 + 0.65 * hash(vec2(id, seed));\n' +
+    '  float fade = smoothstep(0.15, 0.7, noise(vec2(id * 0.41 + seed, along * 1.8 + t * 2.0)));\n' +
+    '  return cov * bright * (0.4 + 0.6 * fade);\n' +
     '}\n' +
     '\n' +
     'void main(){\n' +
     '  vec2 uv = gl_FragCoord.xy / uRes;\n' +
     '  float asp = uRes.x / uRes.y;\n' +
-    '  vec2 p = vec2((uv.x - 0.5) * asp, uv.y - 0.5) * 1.7;\n' +
-    '  float t = uTime * 0.035;\n' +
+    '  vec2 p = vec2((uv.x - 0.5) * asp, uv.y - 0.5) * 2.0;\n' +
+    '  float t = uTime * 0.045;\n' +
     '\n' +
     '  // pointer gently pushes the strands away\n' +
-    '  vec2 m = vec2((uMouse.x - 0.5) * asp, uMouse.y - 0.5) * 1.7;\n' +
+    '  vec2 m = vec2((uMouse.x - 0.5) * asp, uMouse.y - 0.5) * 2.0;\n' +
     '  vec2 dm = p - m;\n' +
-    '  p += dm * uMouseOn * exp(-dot(dm, dm) * 5.0) * 0.35;\n' +
+    '  p += dm * uMouseOn * exp(-dot(dm, dm) * 3.5) * 0.3;\n' +
     '\n' +
-    '  // domain warp\n' +
-    '  vec2 q = vec2(fbm2(p * 1.05 + vec2(0.0, t)), fbm2(p * 1.05 + vec2(5.2, 1.3 - t)));\n' +
-    '  vec2 r = vec2(fbm2(p * 1.25 + 2.2 * q + vec2(1.7, 9.2) + t * 0.7),\n' +
-    '                fbm2(p * 1.25 + 2.2 * q + vec2(8.3, 2.8) - t * 0.6));\n' +
-    '  float field = fbm2(p * 0.85 + 2.0 * r);\n' +
+    '  // height and its slope\n' +
+    '  float h = height(p, t);\n' +
+    '  float e = 0.03;\n' +
+    '  vec2 g = vec2(height(p + vec2(e, 0.0), t) - h, height(p + vec2(0.0, e), t) - h) / e;\n' +
     '\n' +
-    '  // strand coordinate: a slanted ramp bent by the field\n' +
-    '  float s = p.x * 0.55 + p.y * 1.0 + 0.68 * field + 0.28 * r.x + 0.02 * noise(p * 6.0);\n' +
-    '  float along = p.x * 0.86 - p.y * 0.5;\n' +
+    '  // strands follow the dunes: ramp across the screen plus the height\n' +
+    '  float s = p.x * 0.34 + p.y * 1.0 + 0.82 * h;\n' +
+    '  float along = p.x * 1.0 - p.y * 0.34 + 0.9 * h;\n' +
     '\n' +
-    '  float coarse = strands(s, 110.0, 3.1, along, t, 0.36);\n' +
-    '  float fine   = strands(s + 0.013, 240.0, 7.7, along * 1.3, t, 0.42);\n' +
-    '  float lines = coarse * 0.9 + fine * 0.45;\n' +
+    '  float coarse = strands(s, 120.0, 3.1, along, t, 0.50);\n' +
+    '  float fine   = strands(s + 0.011, 260.0, 7.7, along * 1.2, t, 0.52);\n' +
+    '  float lines = coarse * 0.85 + fine * 0.5;\n' +
     '\n' +
-    '  // dune shading: ridges catch the light, valleys fall to black\n' +
-    '  float ridge = fbm(p * 0.6 + 2.0 * r + vec2(3.0, 1.0));\n' +
-    '  ridge += 0.16 * (uv.x - 0.5) - 0.14 * (uv.y - 0.5);\n' +
-    '  float shade = smoothstep(0.28, 0.6, ridge);\n' +
-    '  float glow = smoothstep(0.48, 0.78, ridge);\n' +
+    '  // light from the upper left: sunlit slopes glow, far sides fall into shadow\n' +
+    '  vec2 L = normalize(vec2(-0.55, 0.85));\n' +
+    '  float lit = 0.5 + 0.5 * clamp(dot(g, L) * 2.4, -1.0, 1.0);\n' +
+    '  float crest = smoothstep(0.22, 0.66, h);\n' +
+    '  float light = pow(mix(0.14, 1.0, lit) * (0.35 + 0.65 * crest), 0.95);\n' +
     '\n' +
-    '  vec3 dark = vec3(0.055, 0.018, 0.012);\n' +
-    '  vec3 rust = vec3(0.74, 0.25, 0.08);\n' +
-    '  vec3 hot  = vec3(1.0, 0.52, 0.22);\n' +
-    '  vec3 col = dark * (1.0 + shade * 0.6);\n' +
-    '  col += lines * shade * mix(rust, hot, glow) * 1.6;\n' +
-    '  col += lines * 0.06 * rust;\n' +
-    '  col += rust * 0.05 * shade;\n' +
+    '  vec3 base = vec3(0.045, 0.014, 0.010);\n' +
+    '  vec3 deep = vec3(0.30, 0.075, 0.030);\n' +
+    '  vec3 rust = vec3(0.80, 0.30, 0.09);\n' +
+    '  vec3 hot  = vec3(1.00, 0.58, 0.30);\n' +
+    '  vec3 sc = mix(deep, rust, smoothstep(0.10, 0.60, light));\n' +
+    '  sc = mix(sc, hot, smoothstep(0.62, 1.0, light) * 0.85);\n' +
+    '\n' +
+    '  vec3 col = base * (0.8 + light);\n' +
+    '  col += sc * lines * light * 3.0;\n' +
+    '  col += deep * 0.22 * light;\n' +
     '\n' +
     '  // film grain\n' +
-    '  col += (hash(gl_FragCoord.xy + fract(uTime) * 61.0) - 0.5) * 0.028;\n' +
+    '  col += (hash(gl_FragCoord.xy + fract(uTime) * 61.0) - 0.5) * 0.026;\n' +
     '  outColor = vec4(max(col, 0.0), 1.0);\n' +
     '}\n';
 
