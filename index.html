@@ -15,6 +15,21 @@
 <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
+<svg id="icon-sprite" width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+<symbol id="i-axios" viewBox="0 0 24 24"><path d="M11.068 2.9v19.397L8.954 24V7.864H4.975zM14.934 0v15.767h4.091l-6.2 5.089V1.469z"/></symbol>
+<symbol id="i-css" viewBox="0 0 24 24"><path d="M0 0v20.16A3.84 3.84 0 0 0 3.84 24h16.32A3.84 3.84 0 0 0 24 20.16V3.84A3.84 3.84 0 0 0 20.16 0Zm14.256 13.08c1.56 0 2.28 1.08 2.304 2.64h-1.608c.024-.288-.048-.6-.144-.84-.096-.192-.288-.264-.552-.264-.456 0-.696.264-.696.84-.024.576.288.888.768 1.08.72.288 1.608.744 1.92 1.296q.432.648.432 1.656c0 1.608-.912 2.592-2.496 2.592-1.656 0-2.4-1.032-2.424-2.688h1.68c0 .792.264 1.176.792 1.176.264 0 .456-.072.552-.24.192-.312.24-1.176-.048-1.512-.312-.408-.912-.6-1.32-.816q-.828-.396-1.224-.936c-.24-.36-.36-.888-.36-1.536 0-1.44.936-2.472 2.424-2.448m5.4 0c1.584 0 2.304 1.08 2.328 2.64h-1.608c0-.288-.048-.6-.168-.84-.096-.192-.264-.264-.528-.264-.48 0-.72.264-.72.84s.288.888.792 1.08c.696.288 1.608.744 1.92 1.296.264.432.408.984.408 1.656.024 1.608-.888 2.592-2.472 2.592-1.68 0-2.424-1.056-2.448-2.688h1.68c0 .744.264 1.176.792 1.176.264 0 .456-.072.552-.24.216-.312.264-1.176-.048-1.512-.288-.408-.888-.6-1.32-.816-.552-.264-.96-.576-1.2-.936s-.36-.888-.36-1.536c-.024-1.44.912-2.472 2.4-2.448m-11.031.018c.711-.006 1.419.198 1.839.63.432.432.672 1.128.648 1.992H9.336c.024-.456-.096-.792-.432-.96-.312-.144-.768-.048-.888.24-.12.264-.192.576-.168.864v3.504c0 .744.264 1.128.768 1.128a.65.65 0 0 0 .552-.264c.168-.24.192-.552.168-.84h1.776c.096 1.632-.984 2.712-2.568 2.688-1.536 0-2.496-.864-2.472-2.472v-4.032c0-.816.24-1.44.696-1.848.432-.408 1.146-.624 1.857-.63"/></symbol>
+<symbol id="i-express" viewBox="0 0 24 24"><path d="M24 18.588a1.53 1.53 0 0 1-1.895-.72l-3.45-4.771-.5-.667-4.003 5.444a1.466 1.466 0 0 1-1.802.708l5.158-6.92-4.798-6.251a1.595 1.595 0 0 1 1.9.666l3.576 4.83 3.596-4.81a1.435 1.435 0 0 1 1.788-.668L21.708 7.9l-2.522 3.283a.666.666 0 0 0 0 .994l4.804 6.412zM.002 11.576l.42-2.075c1.154-4.103 5.858-5.81 9.094-3.27 1.895 1.489 2.368 3.597 2.275 5.973H1.116C.943 16.447 4.005 19.009 7.92 17.7a4.08 4.08 0 0 0 2.582-2.876c.207-.666.548-.78 1.174-.588a5.42 5.42 0 0 1-2.589 3.957 6.27 6.27 0 0 1-7.306-.933 6.58 6.58 0 0 1-1.64-3.858c0-.235-.08-.455-.134-.666A88 88 0 0 1 0 11.577zm1.127-.286h9.654c-.06-3.076-2.001-5.258-4.59-5.278-2.882-.04-4.944 2.094-5.071 5.264z"/></symbol>
+<symbol id="i-figma" viewBox="0 0 24 24"><path d="M15.852 8.981h-4.588V0h4.588c2.476 0 4.49 2.014 4.49 4.49s-2.014 4.491-4.49 4.491M12.735 7.51h3.117c1.665 0 3.019-1.355 3.019-3.019s-1.355-3.019-3.019-3.019h-3.117zm0 1.471H8.148c-2.476 0-4.49-2.014-4.49-4.49S5.672 0 8.148 0h4.588v8.981zm-4.587-7.51c-1.665 0-3.019 1.355-3.019 3.019s1.354 3.02 3.019 3.02h3.117V1.471zm4.587 15.019H8.148c-2.476 0-4.49-2.014-4.49-4.49s2.014-4.49 4.49-4.49h4.588v8.98zM8.148 8.981c-1.665 0-3.019 1.355-3.019 3.019s1.355 3.019 3.019 3.019h3.117V8.981zM8.172 24c-2.489 0-4.515-2.014-4.515-4.49s2.014-4.49 4.49-4.49h4.588v4.441c0 2.503-2.047 4.539-4.563 4.539m-.024-7.51a3.023 3.023 0 0 0-3.019 3.019c0 1.665 1.365 3.019 3.044 3.019 1.705 0 3.093-1.376 3.093-3.068v-2.97zm7.704 0h-.098c-2.476 0-4.49-2.014-4.49-4.49s2.014-4.49 4.49-4.49h.098c2.476 0 4.49 2.014 4.49 4.49s-2.014 4.49-4.49 4.49m-.097-7.509c-1.665 0-3.019 1.355-3.019 3.019s1.355 3.019 3.019 3.019h.098c1.665 0 3.019-1.355 3.019-3.019s-1.355-3.019-3.019-3.019z"/></symbol>
+<symbol id="i-html5" viewBox="0 0 24 24"><path d="M1.5 0h21l-1.91 21.563L11.977 24l-8.564-2.438zm7.031 9.75-.232-2.718 10.059.003.23-2.622L5.412 4.41l.698 8.01h9.126l-.326 3.426-2.91.804-2.955-.81-.188-2.11H6.248l.33 4.171L12 19.351l5.379-1.443.744-8.157z"/></symbol>
+<symbol id="i-javascript" viewBox="0 0 24 24"><path d="M0 0h24v24H0zm22.034 18.276c-.175-1.095-.888-2.015-3.003-2.873-.736-.345-1.554-.585-1.797-1.14-.091-.33-.105-.51-.046-.705.15-.646.915-.84 1.515-.66.39.12.75.42.976.9 1.034-.676 1.034-.676 1.755-1.125-.27-.42-.404-.601-.586-.78-.63-.705-1.469-1.065-2.834-1.034l-.705.089c-.676.165-1.32.525-1.71 1.005-1.14 1.291-.811 3.541.569 4.471 1.365 1.02 3.361 1.244 3.616 2.205.24 1.17-.87 1.545-1.966 1.41-.811-.18-1.26-.586-1.755-1.336l-1.83 1.051c.21.48.45.689.81 1.109 1.74 1.756 6.09 1.666 6.871-1.004.029-.09.24-.705.074-1.65zm-8.983-7.245h-2.248c0 1.938-.009 3.864-.009 5.805 0 1.232.063 2.363-.138 2.711-.33.689-1.18.601-1.566.48-.396-.196-.597-.466-.83-.855-.063-.105-.11-.196-.127-.196l-1.825 1.125c.305.63.75 1.172 1.324 1.517.855.51 2.004.675 3.207.405.783-.226 1.458-.691 1.811-1.411.51-.93.402-2.07.397-3.346.012-2.054 0-4.109 0-6.179z"/></symbol>
+<symbol id="i-mongodb" viewBox="0 0 24 24"><path d="M17.193 9.555c-1.264-5.58-4.252-7.414-4.573-8.115-.28-.394-.53-.954-.735-1.44-.036.495-.055.685-.523 1.184-.723.566-4.438 3.682-4.74 10.02-.282 5.912 4.27 9.435 4.888 9.884l.07.05A74 74 0 0 1 11.91 24h.481a29 29 0 0 1 .51-3.07c.417-.296.604-.463.85-.693a11.34 11.34 0 0 0 3.639-8.464c.01-.814-.103-1.662-.197-2.218m-5.336 8.195s0-8.291.275-8.29c.213 0 .49 10.695.49 10.695-.381-.045-.765-1.76-.765-2.405"/></symbol>
+<symbol id="i-mongoose" viewBox="0 0 24 24"><path d="M14.014 7.37a9 9 0 0 0-.808.025c-.218.017-.434.072-.65.11.229.118.456.213.68.315q.339.155.629.387c-.253-.097-.499-.208-.752-.298a8 8 0 0 0-1.624-.421c-.273-.037-.546-.073-.819.005-.276.078-.354.18-.38.458-.04.46.098.887.281 1.298a4.4 4.4 0 0 0 1.185 1.573 4.6 4.6 0 0 0 1.305.787q.205.078.411.155l-.009.032c-.263-.072-.532-.126-.787-.22a4.1 4.1 0 0 1-1.222-.73 4.2 4.2 0 0 1-1.007-1.22 3.4 3.4 0 0 1-.43-1.609l-.012.005C4.891 7.488.402 11.595.035 11.94l-.034.014q-.002.007.003.016L0 11.974l.005-.002q.007.012.013.024c.087-.019.173-.042.26-.054l.069-.01c.324-.115.655-.205.997-.253.484-.069.985-.159 1.48-.156.468.002.943.074 1.402.153q.193.034.38.087c.335.075.65.21.933.391l.06.03c.403.19.758.47 1.038.811.052.057.141.116.187.178.096.114.142.236.303.363v-1.737h2.01l.939 1.733.942-1.733h2.07v3.357l.343-.226s.375-1 2.116-1.14l1.996-.064c-.308-.637-.307-.637-.159-.83.147-.19 1.28-.314 1.48-.433l2.912-.588c.007-.022.015.012.03.007.072-.022.147-.037.25-.061l.66-.16c.042-.025.093-.034.14-.05.308-.107.577-.245.726-.573.145-.319.339-.616.41-.967.022-.111.003-.208-.078-.288a.73.73 0 0 0-.35-.171c-.421-.173-.84-.35-1.264-.513-.261-.101-.529-.185-.795-.27a31 31 0 0 0-.794-.243q-.366-.106-.736-.205c-.24-.066-.48-.133-.72-.192-.282-.07-.565-.13-.847-.195-.215-.05-.428-.102-.644-.146q-.351-.07-.706-.13c-.302-.053-.602-.112-.905-.153-.366-.05-.734-.082-1.101-.125q-.518-.061-1.038-.07m-3.303.767a.2.2 0 0 1 .056.007c.42.13.83.277 1.216.491.365.203.695.45.979.756.012.013.02.028.036.05l-.645-.293-.021.026.37.551-.022.022a2 2 0 0 0-.665-.322l-.02.02.633.74-.416-.136-.017.02c.163.27.376.505.58.775-.354-.2-.665-.42-.956-.669a4.5 4.5 0 0 1-1.01-1.185c-.107-.19-.201-.385-.222-.606a.5.5 0 0 1 .011-.15.12.12 0 0 1 .113-.097m5.424.668c.154.002.311-.006.464.015.278.037.555.092.832.14.158.027.317.052.474.086q.446.098.89.2.294.068.587.14l-.329.161c-.365.027-.731.055-1.097.057a3.3 3.3 0 0 1-.675-.074c-.28-.058-.514-.196-.652-.466-.02-.04-.09-.063-.14-.078-.18-.054-.362-.1-.544-.168.063-.005.126-.014.19-.013m3.223 2.635.005.02q-.12.031-.239.067c-.455.14-.916.266-1.363.428-.28.101-.544.25-.81.388-.233.119-.315.322-.287.575.019.162.04.324.055.488a1.8 1.8 0 0 1-.288-.701c-.035-.169.058-.273.18-.365.238-.178.496-.318.777-.41.35-.117.702-.233 1.059-.325.251-.065.513-.09.77-.133q.071-.014.141-.032M9.141 13.955v2.676h1.869l.064-.066v-2.61l-.97 1.495z"/></symbol>
+<symbol id="i-nextdotjs" viewBox="0 0 24 24"><path d="M18.665 21.978A11.94 11.94 0 0 1 12 24C5.377 24 0 18.623 0 12S5.377 0 12 0s12 5.377 12 12c0 3.583-1.574 6.801-4.067 9.001L9.219 7.2H7.2v9.596h1.615V9.251zm-3.332-8.533 1.6 2.061V7.2h-1.6z"/></symbol>
+<symbol id="i-nodedotjs" viewBox="0 0 24 24"><path d="M11.998 24c-.321 0-.641-.084-.922-.247L8.14 22.016c-.438-.245-.224-.332-.08-.383.585-.203.703-.25 1.328-.604.065-.037.151-.023.218.017l2.256 1.339a.29.29 0 0 0 .272 0l8.795-5.076a.28.28 0 0 0 .134-.238V6.921a.28.28 0 0 0-.137-.242l-8.791-5.072a.28.28 0 0 0-.271 0L3.075 6.68a.28.28 0 0 0-.139.241v10.15a.27.27 0 0 0 .139.235l2.409 1.392c1.307.654 2.108-.116 2.108-.89V7.787c0-.142.114-.253.256-.253h1.115c.139 0 .255.112.255.253v10.021c0 1.745-.95 2.745-2.604 2.745-.508 0-.909 0-2.026-.551L2.28 18.675a1.86 1.86 0 0 1-.922-1.604V6.921c0-.659.353-1.275.922-1.603L11.075.236a1.93 1.93 0 0 1 1.848 0l8.794 5.082c.57.329.924.944.924 1.603v10.15a1.86 1.86 0 0 1-.924 1.604l-8.794 5.078c-.28.163-.599.247-.925.247m7.101-10.007c0-1.9-1.284-2.406-3.987-2.763-2.731-.361-3.009-.548-3.009-1.187 0-.528.235-1.233 2.258-1.233 1.807 0 2.473.389 2.747 1.607a.254.254 0 0 0 .247.199h1.141a.26.26 0 0 0 .186-.081.26.26 0 0 0 .067-.196c-.177-2.098-1.571-3.076-4.388-3.076-2.508 0-4.004 1.058-4.004 2.833 0 1.925 1.488 2.457 3.895 2.695 2.88.282 3.103.703 3.103 1.269 0 .983-.789 1.402-2.642 1.402-2.327 0-2.839-.584-3.011-1.742a.255.255 0 0 0-.253-.215h-1.137a.25.25 0 0 0-.254.253c0 1.482.806 3.248 4.655 3.248 2.788.001 4.386-1.096 4.386-3.013"/></symbol>
+<symbol id="i-react" viewBox="0 0 24 24"><path d="M14.23 12.004a2.236 2.236 0 0 1-2.235 2.236 2.236 2.236 0 0 1-2.236-2.236 2.236 2.236 0 0 1 2.235-2.236 2.236 2.236 0 0 1 2.236 2.236m2.648-10.69c-1.346 0-3.107.96-4.888 2.622-1.78-1.653-3.542-2.602-4.887-2.602-.41 0-.783.093-1.106.278-1.375.793-1.683 3.264-.973 6.365C1.98 8.917 0 10.42 0 12.004c0 1.59 1.99 3.097 5.043 4.03-.704 3.113-.39 5.588.988 6.38.32.187.69.275 1.102.275 1.345 0 3.107-.96 4.888-2.624 1.78 1.654 3.542 2.603 4.887 2.603.41 0 .783-.09 1.106-.275 1.374-.792 1.683-3.263.973-6.365C22.02 15.096 24 13.59 24 12.004c0-1.59-1.99-3.097-5.043-4.032.704-3.11.39-5.587-.988-6.38a2.17 2.17 0 0 0-1.092-.278zm-.005 1.09v.006c.225 0 .406.044.558.127.666.382.955 1.835.73 3.704-.054.46-.142.945-.25 1.44a23.5 23.5 0 0 0-3.107-.534A24 24 0 0 0 12.769 4.7c1.592-1.48 3.087-2.292 4.105-2.295zm-9.77.02c1.012 0 2.514.808 4.11 2.28-.686.72-1.37 1.537-2.02 2.442a23 23 0 0 0-3.113.538 15 15 0 0 1-.254-1.42c-.23-1.868.054-3.32.714-3.707.19-.09.4-.127.563-.132zm4.882 3.05q.684.704 1.36 1.564c-.44-.02-.89-.034-1.345-.034q-.691-.001-1.36.034c.44-.572.895-1.096 1.345-1.565zM12 8.1c.74 0 1.477.034 2.202.093q.61.874 1.183 1.86.557.961 1.018 1.946c-.308.655-.646 1.31-1.013 1.95-.38.66-.773 1.288-1.18 1.87a25.6 25.6 0 0 1-4.412.005 27 27 0 0 1-1.183-1.86q-.557-.961-1.018-1.946a25 25 0 0 1 1.013-1.954c.38-.66.773-1.286 1.18-1.868A25 25 0 0 1 12 8.098zm-3.635.254c-.24.377-.48.763-.704 1.16q-.336.585-.635 1.174c-.265-.656-.49-1.31-.676-1.947.64-.15 1.315-.283 2.015-.386zm7.26 0q1.044.153 2.006.387c-.18.632-.405 1.282-.66 1.933a25.952 25.952 0 0 0-1.345-2.32zm3.063.675q.727.226 1.375.498c1.732.74 2.852 1.708 2.852 2.476-.005.768-1.125 1.74-2.857 2.475-.42.18-.88.342-1.355.493a24 24 0 0 0-1.1-2.98c.45-1.017.81-2.01 1.085-2.964zm-13.395.004c.278.96.645 1.957 1.1 2.98a23 23 0 0 0-1.086 2.964c-.484-.15-.944-.318-1.37-.5-1.732-.737-2.852-1.706-2.852-2.474s1.12-1.742 2.852-2.476c.42-.18.88-.342 1.356-.494m11.678 4.28c.265.657.49 1.312.676 1.948-.64.157-1.316.29-2.016.39a26 26 0 0 0 1.341-2.338zm-9.945.02c.2.392.41.783.64 1.175q.345.586.705 1.143a22 22 0 0 1-2.006-.386c.18-.63.406-1.282.66-1.933zM17.92 16.32c.112.493.2.968.254 1.423.23 1.868-.054 3.32-.714 3.708-.147.09-.338.128-.563.128-1.012 0-2.514-.807-4.11-2.28.686-.72 1.37-1.536 2.02-2.44 1.107-.118 2.154-.3 3.113-.54zm-11.83.01c.96.234 2.006.415 3.107.532.66.905 1.345 1.727 2.035 2.446-1.595 1.483-3.092 2.295-4.11 2.295a1.2 1.2 0 0 1-.553-.132c-.666-.38-.955-1.834-.73-3.703.054-.46.142-.944.25-1.438zm4.56.64q.661.032 1.345.034.691.001 1.36-.034c-.44.572-.895 1.095-1.345 1.565q-.684-.706-1.36-1.565"/></symbol>
+<symbol id="i-redux" viewBox="0 0 24 24"><path d="M16.634 16.504c.87-.075 1.543-.84 1.5-1.754-.047-.914-.796-1.648-1.709-1.648h-.061a1.71 1.71 0 0 0-1.648 1.769c.03.479.226.869.494 1.153-1.048 2.038-2.621 3.536-5.005 4.795-1.603.838-3.296 1.154-4.944.93-1.378-.195-2.456-.81-3.116-1.799-.988-1.499-1.078-3.116-.255-4.734.6-1.17 1.499-2.023 2.099-2.443a10 10 0 0 1-.42-1.543C-.868 14.408-.416 18.752.932 20.805c1.004 1.498 3.057 2.456 5.304 2.456.6 0 1.23-.044 1.843-.194 3.897-.749 6.848-3.086 8.541-6.532zm5.348-3.746c-2.32-2.728-5.738-4.226-9.634-4.226h-.51c-.253-.554-.837-.899-1.498-.899h-.045c-.943 0-1.678.81-1.647 1.753.03.898.794 1.648 1.708 1.648h.074a1.69 1.69 0 0 0 1.499-1.049h.555c2.309 0 4.495.674 6.488 1.992 1.527 1.005 2.622 2.323 3.237 3.897.538 1.288.509 2.547-.045 3.597-.855 1.647-2.294 2.517-4.196 2.517-1.199 0-2.367-.375-2.967-.644-.36.298-.96.793-1.394 1.093 1.318.598 2.652.943 3.94.943 2.922 0 5.094-1.647 5.919-3.236.898-1.798.824-4.824-1.47-7.416zM6.49 17.042c.03.899.793 1.648 1.708 1.648h.06a1.69 1.69 0 0 0 1.648-1.768c0-.9-.779-1.647-1.693-1.647h-.06c-.06 0-.15 0-.226.029-1.243-2.098-1.768-4.347-1.572-6.772.12-1.828.72-3.417 1.797-4.735.9-1.124 2.593-1.68 3.747-1.708 3.236-.061 4.585 3.971 4.689 5.574l1.498.45C17.741 3.197 14.686.62 11.764.62 9.02.62 6.49 2.613 5.47 5.535 4.077 9.43 4.991 13.177 6.7 16.174c-.15.195-.24.539-.21.868"/></symbol>
+<symbol id="i-sass" viewBox="0 0 24 24"><path d="M12 0c6.627 0 12 5.373 12 12s-5.373 12-12 12S0 18.627 0 12 5.373 0 12 0M9.615 15.998c.175.645.156 1.248-.024 1.792l-.065.18q-.037.092-.078.176-.21.435-.555.81c-.698.759-1.672 1.047-2.09.805-.45-.262-.226-1.335.584-2.19.871-.918 2.12-1.509 2.12-1.509v-.003zm9.911-10.861c-.542-2.133-4.077-2.834-7.422-1.645-1.989.707-4.144 1.818-5.693 3.267C4.568 8.48 4.275 9.98 4.396 10.607c.427 2.211 3.457 3.657 4.703 4.73v.006c-.367.18-3.056 1.529-3.686 2.925-.675 1.47.105 2.521.615 2.655 1.575.436 3.195-.36 4.065-1.649.84-1.261.766-2.881.404-3.676.496-.135 1.08-.195 1.83-.104 2.101.24 2.521 1.56 2.43 2.1-.09.539-.523.854-.674.944-.15.091-.195.12-.181.181.015.09.091.09.21.075.165-.03 1.096-.45 1.141-1.471.045-1.29-1.186-2.729-3.375-2.7-.9.016-1.471.091-1.875.256a.4.4 0 0 0-.105-.105c-1.35-1.455-3.855-2.475-3.75-4.41.03-.705.285-2.564 4.8-4.814 3.705-1.846 6.661-1.335 7.171-.21.733 1.604-1.576 4.59-5.431 5.024-1.47.165-2.235-.404-2.431-.615-.209-.225-.239-.24-.314-.194-.12.06-.045.255 0 .375.12.3.585.825 1.396 1.095.704.225 2.43.359 4.5-.45 2.324-.899 4.139-3.405 3.614-5.505z"/></symbol>
+</svg>
 <header class="bar" id="top">
   <div class="wrap">
     <div class="bar-in">
@@ -37,6 +52,7 @@
       <a href="#skills">Skills</a>
       <a href="#journey">Journey</a>
       <a href="#work">Work</a>
+      <a href="https://drive.google.com/uc?export=download&amp;id=1c2Rr7vArQd5N5uKVppZewE3Ux9DUmhN3" target="_blank" rel="noopener">Resume</a>
       <a href="#contact">Say hello</a>
     </nav>
   </div>
@@ -51,6 +67,7 @@
       <p class="lede">I'm Saravanan, a React.js developer with 1 year and 9 months of hands-on experience in JavaScript, HTML, CSS, React and Next.js. I turn wireframes into fast, good-looking applications.</p>
       <div class="hero-actions">
         <a class="btn" href="#work">See my work<sup style="color:inherit">*</sup></a>
+        <a class="btn btn-ghost" href="https://drive.google.com/uc?export=download&amp;id=1c2Rr7vArQd5N5uKVppZewE3Ux9DUmhN3" target="_blank" rel="noopener">Download resume<sup>*</sup></a>
         <span class="mail-line"><span id="hero-mail">sarvan.m20@gmail.com</span> <b>&#xFE42;</b></span>
       </div>
     </div>
@@ -109,35 +126,35 @@
         <div><span class="label">Interface</span><h3>Markup, style and logic</h3></div>
         <div>
           <p>Responsive layouts with semantic markup and CSS, SASS where a project needs it, and JavaScript for the behavior.</p>
-          <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">SASS</span><span class="tag">JavaScript</span></div>
+          <div class="tags"><span class="tag"><svg class="ti" aria-hidden="true"><use href="#i-html5"/></svg>HTML</span><span class="tag"><svg class="ti" aria-hidden="true"><use href="#i-css"/></svg>CSS</span><span class="tag"><svg class="ti" aria-hidden="true"><use href="#i-sass"/></svg>SASS</span><span class="tag"><svg class="ti" aria-hidden="true"><use href="#i-javascript"/></svg>JavaScript</span></div>
         </div>
       </div>
       <div class="row">
         <div><span class="label">Frameworks</span><h3>React and Next.js</h3></div>
         <div>
           <p>Reusable React components, and Next.js applications using SSR, SSG and CSR strategies with both the App Router and the Pages Router.</p>
-          <div class="tags"><span class="tag">React</span><span class="tag">Next.js</span><span class="tag">JSX</span></div>
+          <div class="tags"><span class="tag"><svg class="ti" aria-hidden="true"><use href="#i-react"/></svg>React</span><span class="tag"><svg class="ti" aria-hidden="true"><use href="#i-nextdotjs"/></svg>Next.js</span><span class="tag"><svg class="ti" aria-hidden="true"><use href="#i-react"/></svg>JSX</span></div>
         </div>
       </div>
       <div class="row">
         <div><span class="label">State and data</span><h3>Hooks, context and fetching</h3></div>
         <div>
           <p>State with useState, useEffect and useMemo, context-based state management, and async data fetching with error handling and loading states.</p>
-          <div class="tags"><span class="tag">React hooks</span><span class="tag">Context API</span><span class="tag">Redux</span><span class="tag">Axios</span><span class="tag">RESTful APIs</span></div>
+          <div class="tags"><span class="tag"><svg class="ti" aria-hidden="true"><use href="#i-react"/></svg>React hooks</span><span class="tag"><svg class="ti" aria-hidden="true"><use href="#i-react"/></svg>Context API</span><span class="tag"><svg class="ti" aria-hidden="true"><use href="#i-redux"/></svg>Redux</span><span class="tag"><svg class="ti" aria-hidden="true"><use href="#i-axios"/></svg>Axios</span><span class="tag">RESTful APIs</span></div>
         </div>
       </div>
       <div class="row">
         <div><span class="label">Backend basics</span><h3>APIs and databases</h3></div>
         <div>
           <p>RESTful APIs through Next.js API routes, plus Node.js, Express and MongoDB in a team project.</p>
-          <div class="tags"><span class="tag">Node.js</span><span class="tag">Express.js</span><span class="tag">MongoDB</span><span class="tag">Mongoose</span></div>
+          <div class="tags"><span class="tag"><svg class="ti" aria-hidden="true"><use href="#i-nodedotjs"/></svg>Node.js</span><span class="tag"><svg class="ti" aria-hidden="true"><use href="#i-express"/></svg>Express.js</span><span class="tag"><svg class="ti" aria-hidden="true"><use href="#i-mongodb"/></svg>MongoDB</span><span class="tag"><svg class="ti" aria-hidden="true"><use href="#i-mongoose"/></svg>Mongoose</span></div>
         </div>
       </div>
       <div class="row">
         <div><span class="label">Design and workflow</span><h3>From wireframe to team</h3></div>
         <div>
           <p>Translating wireframes into working code, and working with teams that are remote.</p>
-          <div class="tags"><span class="tag">Figma</span><span class="tag">Remote collaboration</span><span class="tag">Planning and execution</span><span class="tag">Counter measures</span></div>
+          <div class="tags"><span class="tag"><svg class="ti" aria-hidden="true"><use href="#i-figma"/></svg>Figma</span><span class="tag">Remote collaboration</span><span class="tag">Planning and execution</span><span class="tag">Counter measures</span></div>
         </div>
       </div>
     </div>
@@ -233,20 +250,12 @@
   <section class="sec" id="work">
     <div class="sec-head">
       <span class="eyebrow">Work</span>
-      <h2>Two projects, one solo and one with a team.</h2>
+      <h2>Three projects you can open and click through.</h2>
+      <p class="lede">Each one is live. Use the demo link to try it, or the GitHub link to read the code.</p>
     </div>
-    <div class="grid2">
+    <div class="grid-work">
       <article class="frame proj">
-        <div class="mock" aria-hidden="true">
-          <svg viewBox="0 0 320 130">
-            <rect class="m-box" x="8" y="8" width="304" height="114"/>
-            <rect class="m-line" x="20" y="18" width="70" height="8"/>
-            <rect class="m-box" x="244" y="16" width="52" height="14" rx="7"/><circle class="m-acc" cx="289" cy="23" r="4"/>
-            <rect class="m-box" x="20" y="42" width="82" height="68"/><rect class="m-line" x="26" y="48" width="70" height="40"/><rect class="m-acc" x="26" y="94" width="40" height="5"/><rect class="m-line" x="26" y="102" width="28" height="4"/>
-            <rect class="m-box" x="119" y="42" width="82" height="68"/><rect class="m-line" x="125" y="48" width="70" height="40"/><rect class="m-acc" x="125" y="94" width="40" height="5"/><rect class="m-line" x="125" y="102" width="28" height="4"/>
-            <rect class="m-box" x="218" y="42" width="82" height="68"/><rect class="m-line" x="224" y="48" width="70" height="40"/><rect class="m-acc" x="224" y="94" width="40" height="5"/><rect class="m-line" x="224" y="102" width="28" height="4"/>
-          </svg>
-        </div>
+        <div class="shot"><img src="assets/shot-filmfusion.jpg" alt="Filmfusion home page showing a Trending Today row of movie posters on a dark background" width="960" height="480" loading="lazy"></div>
         <span class="proj-meta">Solo project &middot; built in 2 days</span>
         <h3>Filmfusion</h3>
         <p>A movie app with information on your favourite movies and series, such as cast, release date and awards.</p>
@@ -260,19 +269,36 @@
             <li>Responsive design</li>
           </ul>
         </div>
-        <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">SASS</span><span class="tag">JavaScript</span><span class="tag">React</span><span class="tag">ContextAPI</span><span class="tag">RESTful API</span><span class="tag">JSX</span></div>
+        <div class="tags"><span class="tag"><svg class="ti" aria-hidden="true"><use href="#i-html5"/></svg>HTML</span><span class="tag"><svg class="ti" aria-hidden="true"><use href="#i-css"/></svg>CSS</span><span class="tag"><svg class="ti" aria-hidden="true"><use href="#i-sass"/></svg>SASS</span><span class="tag"><svg class="ti" aria-hidden="true"><use href="#i-javascript"/></svg>JavaScript</span><span class="tag"><svg class="ti" aria-hidden="true"><use href="#i-react"/></svg>React</span><span class="tag"><svg class="ti" aria-hidden="true"><use href="#i-react"/></svg>ContextAPI</span><span class="tag">RESTful API</span><span class="tag"><svg class="ti" aria-hidden="true"><use href="#i-react"/></svg>JSX</span></div>
+        <div class="proj-links">
+          <a class="btn btn-sm" href="https://fullyfilmfusion.vercel.app/" target="_blank" rel="noopener">Live demo<sup style="color:inherit">*</sup></a>
+          <a class="btn btn-ghost btn-sm" href="https://github.com/MSarvan/FilmFusion" target="_blank" rel="noopener">GitHub<sup>*</sup></a>
+        </div>
       </article>
 
       <article class="frame proj">
-        <div class="mock" aria-hidden="true">
-          <svg viewBox="0 0 320 130">
-            <rect class="m-box" x="8" y="8" width="304" height="114"/>
-            <rect class="m-line" x="20" y="18" width="60" height="8"/><rect class="m-acc" x="262" y="17" width="38" height="10"/>
-            <circle class="m-line" cx="32" cy="52" r="9"/><rect class="m-line" x="50" y="46" width="150" height="6"/><rect class="m-line" x="50" y="58" width="100" height="5"/>
-            <circle class="m-line" cx="32" cy="86" r="9"/><rect class="m-line" x="50" y="80" width="170" height="6"/><rect class="m-line" x="50" y="92" width="120" height="5"/>
-            <rect class="m-box" x="236" y="42" width="64" height="62"/><rect class="m-line" x="244" y="52" width="48" height="5"/><rect class="m-line" x="244" y="64" width="36" height="5"/><rect class="m-acc" x="244" y="82" width="26" height="6"/>
-          </svg>
+        <div class="shot"><img src="assets/shot-mcaffeine.jpg" alt="mCaffeine hair care page with a row of product cards, prices and Add to Cart buttons" width="960" height="480" loading="lazy"></div>
+        <span class="proj-meta">Solo project &middot; built in 2 days</span>
+        <h3>mCaffeine</h3>
+        <p>An online shopping site for personal care, including hair and skin, with coffee-based vegan products.</p>
+        <div>
+          <h4>Features</h4>
+          <ul>
+            <li>Signup and sign in</li>
+            <li>Product carousel and slideshow</li>
+            <li>Add to cart</li>
+            <li>Apply coupon for discount</li>
+          </ul>
         </div>
+        <div class="tags"><span class="tag"><svg class="ti" aria-hidden="true"><use href="#i-html5"/></svg>HTML</span><span class="tag"><svg class="ti" aria-hidden="true"><use href="#i-css"/></svg>CSS</span><span class="tag"><svg class="ti" aria-hidden="true"><use href="#i-javascript"/></svg>JavaScript</span><span class="tag">DOM</span><span class="tag">Local storage</span></div>
+        <div class="proj-links">
+          <a class="btn btn-sm" href="https://m-caffeine-app.vercel.app/" target="_blank" rel="noopener">Live demo<sup style="color:inherit">*</sup></a>
+          <a class="btn btn-ghost btn-sm" href="https://github.com/MSarvan/m-caffeine-App" target="_blank" rel="noopener">GitHub<sup>*</sup></a>
+        </div>
+      </article>
+
+      <article class="frame proj">
+        <div class="shot"><img src="assets/shot-devto.jpg" alt="Dev.to clone home page with a posts feed, left navigation and a sidebar of listings" width="960" height="480" loading="lazy"></div>
         <span class="proj-meta">Team of 5 &middot; built in 6 days</span>
         <h3>Clone of Dev.to</h3>
         <p>DEV is a community of software developers who help one another out. This is a collaborative clone of that platform.</p>
@@ -292,7 +318,11 @@
             <li>Navbar and footer</li>
           </ul>
         </div>
-        <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">ExpressJs</span><span class="tag">MongoDb</span><span class="tag">Mongoose</span><span class="tag">React</span><span class="tag">Redux</span></div>
+        <div class="tags"><span class="tag"><svg class="ti" aria-hidden="true"><use href="#i-html5"/></svg>HTML</span><span class="tag"><svg class="ti" aria-hidden="true"><use href="#i-css"/></svg>CSS</span><span class="tag"><svg class="ti" aria-hidden="true"><use href="#i-javascript"/></svg>JavaScript</span><span class="tag"><svg class="ti" aria-hidden="true"><use href="#i-express"/></svg>ExpressJs</span><span class="tag"><svg class="ti" aria-hidden="true"><use href="#i-mongodb"/></svg>MongoDb</span><span class="tag"><svg class="ti" aria-hidden="true"><use href="#i-mongoose"/></svg>Mongoose</span><span class="tag"><svg class="ti" aria-hidden="true"><use href="#i-react"/></svg>React</span><span class="tag"><svg class="ti" aria-hidden="true"><use href="#i-redux"/></svg>Redux</span></div>
+        <div class="proj-links">
+          <a class="btn btn-sm" href="https://dev-dot-to.netlify.app/" target="_blank" rel="noopener">Live demo<sup style="color:inherit">*</sup></a>
+          <a class="btn btn-ghost btn-sm" href="https://github.com/MSarvan/dev-dot-to-clone" target="_blank" rel="noopener">GitHub<sup>*</sup></a>
+        </div>
       </article>
     </div>
     <div class="more"><a class="btn btn-ghost" href="https://github.com/MSarvan" target="_blank" rel="noopener">More on GitHub<sup>*</sup></a></div>
@@ -328,6 +358,7 @@
       <p class="lede">I'm open to remote or hybrid roles and willing to relocate. Send a note about the role or project.</p>
       <div class="hero-actions">
         <a class="btn" href="mailto:sarvan.m20@gmail.com">Write an email<sup style="color:inherit">*</sup></a>
+        <a class="btn btn-ghost" href="https://drive.google.com/uc?export=download&amp;id=1c2Rr7vArQd5N5uKVppZewE3Ux9DUmhN3" target="_blank" rel="noopener">Download resume<sup>*</sup></a>
         <a class="btn btn-ghost" href="https://www.linkedin.com/in/saravana-m" target="_blank" rel="noopener">LinkedIn<sup>*</sup></a>
         <a class="btn btn-ghost" href="https://github.com/MSarvan" target="_blank" rel="noopener">GitHub<sup>*</sup></a>
       </div>
@@ -349,7 +380,7 @@
     </div>
     <div>
       <h5>Navigation</h5>
-      <ul><li><a href="#home">Home</a></li><li><a href="#skills">Skills</a></li><li><a href="#journey">Journey</a></li><li><a href="#work">Work</a></li></ul>
+      <ul><li><a href="#home">Home</a></li><li><a href="#skills">Skills</a></li><li><a href="#journey">Journey</a></li><li><a href="#work">Work</a></li><li><a href="https://drive.google.com/uc?export=download&amp;id=1c2Rr7vArQd5N5uKVppZewE3Ux9DUmhN3" target="_blank" rel="noopener">Resume</a></li></ul>
     </div>
     <div>
       <h5>Social</h5>

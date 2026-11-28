@@ -166,7 +166,8 @@ sup { font-size: 0.7em; color: var(--accent); margin-left: 1px; }
 .row .label { font-family: var(--f-mono); font-size: 0.74rem; text-transform: uppercase; letter-spacing: 0.12em; color: var(--accent); display: block; margin-bottom: 0.6rem; }
 .row p { color: var(--muted); margin-bottom: 1rem; }
 .tags { display: flex; flex-wrap: wrap; gap: 0.5rem; }
-.tag { font-family: var(--f-mono); font-size: 0.78rem; padding: 0.3rem 0.65rem; border: 1px solid var(--line); background: var(--bg-2); }
+.tag { display: inline-flex; align-items: center; gap: 0.45rem; font-family: var(--f-mono); font-size: 0.78rem; padding: 0.3rem 0.65rem; border: 1px solid var(--line); background: var(--bg-2); }
+.ti { width: 1.05em; height: 1.05em; flex: none; fill: var(--accent); }
 
 /* bring grid */
 .grid4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; }
@@ -189,7 +190,11 @@ sup { font-size: 0.7em; color: var(--accent); margin-left: 1px; }
 
 /* projects */
 .grid2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
-.proj { padding: 1.5rem; display: grid; gap: 1.1rem; align-content: start; }
+.proj { padding: 1.5rem; display: flex; flex-direction: column; gap: 1.1rem; min-width: 0; }
+.shot { border: 1px solid var(--line); background: var(--bg); overflow: hidden; }
+.shot img { display: block; width: 100%; height: auto; aspect-ratio: 2 / 1; object-fit: cover; object-position: top; }
+.proj-links { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: auto; padding-top: 0.4rem; }
+.grid-work { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; }
 .mock { border: 1px solid var(--line); background: var(--bg); padding: 0.6rem; }
 .mock svg { display: block; width: 100%; height: auto; }
 .m-line { fill: var(--line); }
@@ -246,6 +251,7 @@ sup { font-size: 0.7em; color: var(--accent); margin-left: 1px; }
 @media (max-width: 980px) {
   .grid4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .grid3 { grid-template-columns: minmax(0, 1fr); }
+  .grid-work { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 860px) {
   .nav, .bar-right .btn { display: none; }

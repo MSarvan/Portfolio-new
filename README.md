@@ -52,4 +52,9 @@ Any other static host (Netlify, Vercel, Cloudflare Pages) also works. Point it a
 - **Colors and fonts:** edit the variables at the top of `css/styles.css`.
 - **Content:** all text is in `index.html`.
 - **Hero animation:** change `SPEED` in `js/hero-bg.js` to make the flow faster or slower. Strand density is the second argument of the two `strands(...)` calls in the shader (`110.0` and `240.0`), and the colors are the `dark`, `rust` and `hot` vectors. The hero keeps its dark palette in both the light and dark page themes, set in `.hero` in `css/styles.css`.
-- **Links to check:** the LinkedIn link (`linkedin.com/in/saravana-m`) was inferred from the resume, and both project cards link to the GitHub profile. Replace them with your exact URLs.
+- **Projects:** each card in `index.html` has its screenshot in `assets/` plus a live demo link and a GitHub link. To add a project, copy one `<article class="frame proj">` block.
+- **Resume:** the Download resume buttons point to a Google Drive file. Search `index.html` for `drive.google.com` to change it.
+
+## Credits
+
+Technology icons come from [Simple Icons](https://simpleicons.org/) (CC0). The logos are trademarks of their respective owners and appear here only to name the tools used.
